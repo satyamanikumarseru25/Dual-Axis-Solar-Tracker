@@ -47,7 +47,7 @@ The process repeats continuously until the light intensity differences fall with
 
 The following circuit represents the Tinkercad simulation setup.
 
-![Solar Tracker Circuit](Simulation/tinkercad_circuit.png)
+![Solar Tracker Circuit](./tinkercad_circuit.png)
 
 ### Pin Configuration
 
@@ -63,6 +63,9 @@ The following circuit represents the Tinkercad simulation setup.
 ## 6. Software Implementation
 
 The firmware is developed using Arduino C++ and the Servo library.
+### Arduino Source Code
+
+[View Arduino Source Code](./dualaxis_solar_panel_tracker.ino)
 
 Key features of the control algorithm:
 
@@ -85,19 +88,16 @@ Key features of the control algorithm:
 
 ## 7. Working Demonstration
 
-[Watch the Solar Tracker Working Demonstration](Media/working_demo.mp4)
+[Watch the Solar Tracker Working Demonstration](./solar_tracker_background_blurred_h264.mp4)
 
-## 8. Tinkercad Simulation
 
-[Open Tinkercad Circuit Simulation](PASTE_YOUR_TINKERCAD_LINK_HERE)
-
-## 9. Project Documentation
+## 8. Project Documentation
 
 Refer to the complete project report for detailed hardware design, control methodology, implementation and performance discussion.
 
-[View Project Report](Documentation/Lab_Report.pdf)
+[View Project Report](./Dual-Axis_Solar_Tracker_Report_submission.pdf)
 
-## 10. Team
+## 9. Team
 
 Developed as a group project by undergraduate students of the Department of Mechanical Engineering, IIT Kharagpur.
 
